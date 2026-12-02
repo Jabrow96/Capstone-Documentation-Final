@@ -15,11 +15,23 @@
                 <h2>1. Project and URLs</h2>
                 <dl>
                     <dt>Project, audience, and purpose</dt>
-                    <dd>[Two or three sentences]</dd>
+                    <dd>ImJustPrinting is a sample online shop for hobbyists, students, people fixing things at home, and small teams who need a custom 3D-printed part. The site explains the service, shows sample prints with estimated prices, and walks visitors from choosing a design to sending an order request. Checkout is only a mock-up: it will not collect card details or process a payment.</dd>
                     <dt>Priority tasks</dt>
-                    <dd>[Two or three tasks]</dd>
+                    <dd>
+                        <ol>
+                            <li>Browse example parts, compare estimated prices, and learn what the shop can make.</li>
+                            <li>Choose a design and set its printing material, size, strength, and finish.</li>
+                            <li>Review the order summary and send a sample order request.</li>
+                        </ol>
+                    </dd>
                     <dt>Pages</dt>
-                    <dd>[Three or four page names]</dd>
+                    <dd>
+                        <ol>
+                            <li><strong>Home:</strong> example prints, estimated prices, and a short introduction to the shop.</li>
+                            <li><strong>Configure a Print:</strong> choose a design and set its filament (printing material), size, strength, and finish.</li>
+                            <li><strong>Review &amp; Submit:</strong> check the order summary and view a sample checkout; no real payment is taken.</li>
+                        </ol>
+                    </dd>
                     <dt>Repository</dt>
                     <dd>[URL]</dd>
                     <dt>Published site</dt>
@@ -41,14 +53,92 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>[Course component]</td>
-                            <td>[Page/component/file]</td>
-                            <td>[Why it belongs]</td>
-                            <td>[Adapt, refactor, replace, omit, or new]</td>
+                            <td>Page purpose and structure</td>
+                            <td>All pages: clear page titles and descriptions, main page sections, and headings in a sensible order</td>
+                            <td>Helps visitors understand the shop and follow the steps to send an order request.</td>
+                            <td>Adapt Module 4's clear page structure, but replace the story content with shop information.</td>
+                        </tr>
+                        <tr>
+                            <td>Shared design system</td>
+                            <td><code>styles.css</code>: shared colors, spacing, type, page parts, and keyboard/hover styles</td>
+                            <td>Keeps the pages consistent and easy to read on different screen sizes.</td>
+                            <td>Bring the most useful styles from Modules 4–6 together in one shared stylesheet.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsive navigation</td>
+                            <td>All pages: the same header and menu; <code>navigation.js</code> opens and closes the small-screen menu</td>
+                            <td>Connects the three pages and shows visitors which page they are on.</td>
+                            <td>Adapt Module 5's keyboard-friendly menu; change its labels and links for the print shop.</td>
+                        </tr>
+                        <tr>
+                            <td>Figure and caption</td>
+                            <td><code>index.html</code>: sample print image in a <code>figure</code> with a <code>figcaption</code></td>
+                            <td>Shows a sample product and tells visitors what the image shows and where it came from.</td>
+                            <td>Reuse Module 4's figure layout, but choose a different, properly credited print image.</td>
+                        </tr>
+                        <tr>
+                            <td>Accessible data table</td>
+                            <td><code>index.html</code>: a table comparing sample prints and estimated prices, with a note about estimates</td>
+                            <td>Lets visitors compare options and understand that the prices are not final quotes.</td>
+                            <td>New; the earlier projects do not have useful print-shop prices to reuse.</td>
+                        </tr>
+                        <tr>
+                            <td>Configuration form</td>
+                            <td><code>configure.html</code>: labeled choices for design, filament, size, strength, and finish, with help and correction tips</td>
+                            <td>Collects the choices needed to describe a custom print and helps visitors fix mistakes.</td>
+                            <td>Adapt Module 6's labeled choice pattern, then add print options and clear form instructions.</td>
+                        </tr>
+                        <tr>
+                            <td>Order review and payment placeholder</td>
+                            <td><code>checkout.html</code>: order summary and a clearly marked sample payment area</td>
+                            <td>Shows what checkout could look like without pretending to take a real order or payment.</td>
+                            <td>New; keep it nonfunctional and never ask for real card details.</td>
+                        </tr>
+                        <tr>
+                            <td>Original SVG</td>
+                            <td><code>assets/part-diagram.svg</code>, shown on <code>configure.html</code></td>
+                            <td>A simple drawing shows the part's size or how it should sit on the printer.</td>
+                            <td>Create a new drawing for this shop; none of the earlier images fit.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsive layout</td>
+                            <td>All pages in <code>styles.css</code>; one column on narrow screens, with more room used on wider screens</td>
+                            <td>Keeps the menu, product details, forms, and order summary usable on phones and when zoomed in.</td>
+                            <td>Adapt and simplify the layouts from Modules 4–6.</td>
+                        </tr>
+                        <tr>
+                            <td>Positioning and layering</td>
+                            <td><code>configure.html</code>: keep the order summary beside the form on wide screens; place it back in the page on small screens</td>
+                            <td>Keeps the estimate nearby without covering the form.</td>
+                            <td>Adapt Module 4's sticky sidebar idea for wide screens; leave out the quote overlap and extra layers.</td>
+                        </tr>
+                        <tr>
+                            <td>CSS shape and fallback</td>
+                            <td>The product image on <code>index.html</code>; an optional angled edge in <code>styles.css</code></td>
+                            <td>Adds a small visual detail; the full image and caption still make sense without it.</td>
+                            <td>Adapt Module 4's angled image edge, with a plain rectangular image as the fallback.</td>
+                        </tr>
+                        <tr>
+                            <td>Effect, motion, and reduced motion</td>
+                            <td><code>styles.css</code>: visible keyboard focus, hover and press feedback, selected choices, and reduced-motion settings</td>
+                            <td>Makes it clear what is selected or active, even when visitors turn off motion.</td>
+                            <td>Adapt Module 6's feedback and reduced-motion styles; leave out its unrelated confirmation animation.</td>
+                        </tr>
+                        <tr>
+                            <td>Testing and repair evidence</td>
+                            <td><code>capstone-evidence.html</code>, Sections 3–4</td>
+                            <td>Records the checks, three important problems, the fixes, and what happened when each was tested again.</td>
+                            <td>Use earlier test records as a guide, but add fresh results for this shop.</td>
+                        </tr>
+                        <tr>
+                            <td>Sources, asset credits, and AI disclosure</td>
+                            <td><code>capstone-evidence.html</code>, Section 6</td>
+                            <td>Credits the sources and images and explains whether AI helped with the project.</td>
+                            <td>Follow earlier documentation examples and list the sources, image permissions, and AI use for this site.</td>
                         </tr>
                     </tbody>
                 </table>
-                <p>Add enough rows to locate semantic structure, the design system, figure, table, form, SVG, navigation/layout, positioning/layering, shape, effect/motion, testing, and documentation.</p>
+                <p>This is the plan for now. Update it if building or testing the site leads to a different choice.</p>
             </section>
             <section>
                 <h2>3. Focused Release Check</h2>
