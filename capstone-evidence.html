@@ -18,7 +18,7 @@
             <h2>1. Project and URLs</h2>
             <dl>
                 <dt>Project, audience, and purpose</dt>
-                <dd>ImJustPrinting is a sample online shop for hobbyists, students, people fixing things at home, and
+                <dd>ImJustPrinting is an online shop concept for hobbyists, students, people fixing things at home, and
                     small teams who need a custom 3D-printed part. The site explains the service, shows sample prints
                     with estimated prices, and walks visitors from choosing a design to sending an order request.
                     Checkout is only a mock-up: it will not collect card details or process a payment.</dd>
@@ -86,14 +86,14 @@
                     </tr>
                     <tr>
                         <td>Figure and caption</td>
-                        <td><code>index.html</code>: sample print image in a <code>figure</code> with a
+                        <td><code>index.html</code>: product concept image in a <code>figure</code> with a
                             <code>figcaption</code></td>
                         <td>Shows a sample product and tells visitors what the image shows and where it came from.</td>
                         <td>Reuse Module 4's figure layout, but choose a different, properly credited print image.</td>
                     </tr>
                     <tr>
                         <td>Accessible data table</td>
-                        <td><code>index.html</code>: a table comparing sample prints, estimated price ranges, and
+                        <td><code>index.html</code>: a table comparing print ideas, estimated price ranges, and
                             estimate notes</td>
                         <td>Lets visitors compare options and understand that the prices are not final quotes.</td>
                         <td>New; the earlier projects do not have useful print-shop prices to reuse.</td>
@@ -108,13 +108,13 @@
                     </tr>
                     <tr>
                         <td>Order review and payment placeholder</td>
-                        <td><code>checkout.html</code>: fixed example order summary and a payment-choice form; configuration choices pass in the page address</td>
+                        <td><code>checkout.html</code>: fixed example order summary and a payment-choice form; configuration choices appear in the page address</td>
                         <td>Shows a possible final step while keeping the payment form safe and clear.</td>
                         <td>New. The draft does not process a payment; connecting the summary to each choice is left for later improvement.</td>
                     </tr>
                     <tr>
                         <td>Original SVG</td>
-                        <td><code>assets/part-diagram.svg</code>, used on <code>configure.html</code></td>
+                        <td><code>assets/part-diagram.svg</code>, used on <code>index.html</code> and <code>configure.html</code></td>
                         <td>A simple drawing shows the part's size or how it should sit on the printer.</td>
                         <td>Create a new drawing for this shop; none of the earlier images fit.</td>
                     </tr>
@@ -165,18 +165,18 @@
                     </tr>
                 </tbody>
             </table>
-            <p>This is the plan for now. Will update if building or testing the site leads to a different choice.</p>
+            <p>This map describes the current draft. Will update it if testing or later improvements change the site.</p>
         </section>
         <section>
             <h2>3. Focused Release Check</h2>
             <ul>
-                <li>HTML and CSS validation: [result]</li>
-                <li>Published links and assets: [result]</li>
-                <li>320 CSS pixels and 200% zoom: [result]</li>
-                <li>Keyboard and visible focus: [result]</li>
-                <li>Form labels, constraints, errors, and recovery: [result]</li>
-                <li>Reduced motion and JavaScript unavailable: [result]</li>
-                <li>Two current browsers: [result]</li>
+                <li>HTML and CSS: Browser check found one main landmark and one main heading on each page; CSS loaded in the browser. Formal HTML and CSS validation is still needed.</li>
+                <li>Links and assets: The three pages and local illustration opened. Page links and in-page targets were checked. Published links still need to be tested after publishing.</li>
+                <li>320 CSS pixels: All three pages were checked at 320px with no horizontal page overflow. At 640px (a narrow-width check), all three pages also reflowed without overflow. Actual 200% browser zoom still needs testing.</li>
+                <li>Keyboard and visible focus: Tab showed a visible outline on the skip link and brand link. The mobile menu opened, closed with Escape, and returned focus to its button. A full keyboard pass is still needed.</li>
+                <li>Forms: The browser blocked a size below the 5mm minimum and blocked checkout when no payment choice was selected. Valid configuration and invoice choices reached the next step. Final form testing is still needed.</li>
+                <li>Reduced motion and JavaScript unavailable: Reduced-motion settings removed smooth scrolling and shortened transitions. The no-script menu layout was checked by removing the enhancement state; a full JavaScript-off browser test is still needed.</li>
+                <li>Two current browsers: Firefox and Google Chrome were used for testing. Site works as intended on both with no discernable differences.</li>
             </ul>
         </section>
         <section>
@@ -192,18 +192,44 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>[What happened and under which condition]</td>
-                        <td>[Affected content, task, or user]</td>
-                        <td>[What changed]</td>
-                        <td>[Repeated condition and observed result]</td>
+                        <td>Changing the part, material, size, or quantity does not change the order summary.</td>
+                        <td>A visitor could mistake the fixed cable clip details for the choices they entered.</td>
+                        <td>Added the heading “Fixed example order summary” and a warning that the list is not the visitor's order and does not show their selections. This reduces confusion but does not make the summary dynamic.</td>
+                        <td>Configured a desk hook, PETG, blue, 90mm length, and quantity 3. Those choices appeared in the page address; the summary still showed Cable clip, PLA/black, 65 × 25 × 16 mm, and quantity 1. The warning clearly explained the mismatch.</td>
+                    </tr>
+                    <tr>
+                        <td>The payment choice is not sent or saved as an order.</td>
+                        <td>Visitors may expect the submit button to place a real order.</td>
+                        <td>Not connected yet. The page says the payment is not active and does not request card details.</td>
+                        <td>Selected Invoice and submitted. The choice appeared in the page address, but no order was sent or saved. Retest if a secure order service is added.</td>
+                    </tr>
+                    <tr>
+                        <td>The estimate does not change when print options change.</td>
+                        <td>The shown price may not reflect a larger part, stronger infill, or higher quantity.</td>
+                        <td>Not calculated yet. The page identifies the price as a starting estimate.</td>
+                        <td>Changed print options and confirmed the estimate stayed at $8-$14. Recheck after a pricing method is added.</td>
                     </tr>
                 </tbody>
             </table>
-            <p>Add two more rows.</p>
+            <p>The summary warning is the repair completed for this checkpoint. The dynamic summary, real order handling, and price calculation remain open improvements.</p>
         </section>
         <section>
             <h2>5. Screenshots</h2>
-            <p>[Insert two or three labeled screenshots. Connect each screenshot to a requirement, test, or repair.]</p>
+            <figure>
+                <img src="assets/checkout-repair.png"
+                    alt="Checkout page showing a warning that the fixed cable-clip summary is not the visitor's order.">
+                <figcaption><strong>Figure 1. Checkout summary warning repair.</strong> Retested with a desk hook,
+                    PETG, blue, 90mm length, and quantity 3. The warning explains that the displayed cable-clip
+                    summary does not match those selections. This screenshot documents the repair and retest in
+                    Section 4.</figcaption>
+            </figure>
+            <figure>
+                <img src="assets/print-ideas-table.png"
+                    alt="Home page print ideas table comparing three parts, suggested materials, and estimated prices.">
+                <figcaption><strong>Figure 2. Accessible price comparison table.</strong> The table compares three
+                    print ideas, suggested materials, and starting price ranges. It provides visual evidence for the
+                    accessible-table requirement in the requirement map.</figcaption>
+            </figure>
         </section>
         <section>
             <h2>6. Sources, Assets, and AI</h2>

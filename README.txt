@@ -1,14 +1,25 @@
-GIT 337 FINAL CAPSTONE DOCUMENTATION STARTER
+IMJUSTPRINTING CAPSTONE DRAFT
 
-This is a concise evidence template, not a website starter.
+Open index.html in a browser to explore the three connected pages:
+- index.html introduces the shop, shows a product concept, compares starting prices, and explains the service.
+- configure.html collects a part idea, filament, color, size, infill, finish, and quantity.
+- checkout.html shows an order summary and a payment-choice form.
 
-1. Build the three- or four-page capstone in your own GitHub repository.
-2. Replace every bracketed prompt in capstone-evidence.html.
-3. Add only the table rows needed to cover the requirements and three findings.
-4. Insert two or three labeled screenshots.
-5. Export the completed page as one PDF.
-6. Click every URL in the PDF before submitting it to Canvas.
+The shared styles are in styles.css. navigation.js only opens and closes the small-screen menu. The original drawing is assets/part-diagram.svg.
 
-For the Practice checkpoint, complete Sections 1–4 with a working draft, three findings, and at least one repair/retest.
-For the final Deliverable, revise all six sections and include the final URLs and results.
+DRAFT LIMITS
+- The configured choices appear in the checkout page address, but the order summary is still a fixed example.
+- The payment choices are a visual placeholder. No card details are requested, no order is saved.
+- Prices are starting estimates, not quotes.
 
+These are areas I will revisit in the final version.
+
+CHECKPOINT TESTS COMPLETED SO FAR
+- Opened all three pages, followed the configuration-to-checkout flow, and confirmed the local illustration loads.
+- Confirmed invalid size values and an unselected payment choice are blocked by browser form validation.
+- Checked all three pages at 320px, 640px, and 1280px; no horizontal page overflow appeared.
+- Checked visible keyboard focus, the menu's Escape behavior, and focus returning to its button.
+- Checked reduced-motion settings and the navigation's no-enhancement layout.
+- Reproduced a mismatch between configured options and the fixed checkout summary. Added a clear warning above the summary and retested with a desk hook, PETG, 90mm length, and quantity 3; the warning now explains the mismatch.
+
+Still needed for final evidence: formal HTML/CSS validation, 200% browser zoom, a JavaScript-off test, published-link checks, and later improvements to the fixed summary, order handling, and estimate.

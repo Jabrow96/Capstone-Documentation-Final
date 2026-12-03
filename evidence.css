@@ -31,6 +31,17 @@ table {
     border-collapse: collapse;
 }
 
+section figure {
+    margin: 1.5rem 0;
+}
+
+section figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #747474;
+}
+
 th,
 td {
     border: 1px solid #747474;
