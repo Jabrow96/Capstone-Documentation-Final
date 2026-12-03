@@ -458,6 +458,79 @@ h2 {
   font-size: .82rem;
 }
 
+.order-panel,
+.payment-panel {
+  max-width: 54rem;
+  margin-block: 1.25rem;
+}
+
+.order-summary {
+  margin: 0;
+}
+
+.order-summary > div {
+  display: grid;
+  grid-template-columns: minmax(8rem, .8fr) minmax(0, 1.2fr);
+  gap: .75rem;
+  padding-block: .6rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.order-summary dt {
+  font-weight: 750;
+}
+
+.order-summary dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.order-summary .summary-total {
+  color: var(--brand-dark);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.payment-option {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  gap: .65rem;
+  align-items: start;
+  margin-block: .8rem;
+  padding: .7rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+}
+
+.payment-option input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: .2rem 0 0;
+  accent-color: var(--brand);
+}
+
+.payment-option:focus-within {
+  outline: .2rem solid var(--focus);
+  outline-offset: .15rem;
+}
+
+.payment-option:has(input:checked) {
+  background: #eef7f1;
+  border: 2px solid var(--brand);
+  padding: calc(.7rem - 1px);
+}
+
+.checkout-note {
+  padding: .8rem 1rem;
+  background: #fff5d8;
+  border-inline-start: .3rem solid #a96900;
+}
+
+.back-link {
+  margin-block: 1.5rem;
+}
+
 @media (min-width: 48rem) {
   .primary-nav {
     width: auto;

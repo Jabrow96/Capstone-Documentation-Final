@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review a print request and choose a payment option before submitting.">
+  <title>Review and Submit | ImJustPrinting</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">ImJustPrinting</span>
+        <span class="brand-tagline">Custom 3D-printed parts</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="menu-button" type="button" aria-controls="primary-menu" aria-expanded="false" hidden>Menu</button>
+        <ul class="nav-list" id="primary-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="configure.html">Configure a print</a></li>
+          <li><a href="checkout.html" aria-current="page">Review and submit</a></li>
+          <li><a href="index.html#examples">Print ideas</a></li>
+          <li><a href="index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container page-content">
+    <p class="eyebrow">Review your request</p>
+    <h1>Review and submit</h1>
+    <p class="intro">Check the example order details and choose how you would prefer to pay.</p>
+
+    <section class="panel order-panel" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Order summary</h2>
+      <p>When you continue from Print details, your choices appear in this page's address. They are not saved, so the summary below stays as a fixed cable clip example.</p>
+      <dl class="order-summary">
+        <div><dt>Part</dt><dd>Cable clip</dd></div>
+        <div><dt>Filament</dt><dd>PLA, black</dd></div>
+        <div><dt>Size</dt><dd>65 × 25 × 16 mm</dd></div>
+        <div><dt>Infill and strength</dt><dd>20% · light use</dd></div>
+        <div><dt>Finish</dt><dd>Standard print lines</dd></div>
+        <div><dt>Quantity</dt><dd>1</dd></div>
+        <div class="summary-total"><dt>Estimated price</dt><dd>$8–$14</dd></div>
+      </dl>
+      <p class="small-note">This starting estimate does not include shipping. The final price may change.</p>
+    </section>
+
+    <section class="panel payment-panel" aria-labelledby="payment-heading">
+      <h2 id="payment-heading">Payment choice</h2>
+      <p class="checkout-note"><strong>Payment is not connected yet.</strong> This page will not charge you or accept card details.</p>
+      <form action="checkout.html#request-note" method="get">
+        <fieldset class="form-section">
+          <legend>How would you prefer to pay?</legend>
+          <div class="payment-option">
+            <input id="card-option" name="payment" type="radio" value="card" required>
+            <label for="card-option">Credit or debit card</label>
+          </div>
+          <div class="payment-option">
+            <input id="invoice-option" name="payment" type="radio" value="invoice">
+            <label for="invoice-option">Invoice</label>
+          </div>
+          <p class="field-help">Choose one option to continue. No card number or security code is requested.</p>
+        </fieldset>
+        <button class="button" type="submit">Submit order request</button>
+      </form>
+      <p class="small-note" id="request-note">This draft does not send or save an order. The form only demonstrates the steps.</p>
+    </section>
+
+    <p class="back-link"><a href="configure.html">Back to print details</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>ImJustPrinting</strong> · Custom parts for your project</p>
+    </div>
+  </footer>
+</body>
+</html>
