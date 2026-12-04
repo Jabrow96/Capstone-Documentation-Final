@@ -93,9 +93,9 @@
                     </tr>
                     <tr>
                         <td>Accessible data table</td>
-                        <td><code>index.html</code>: a table comparing print ideas, estimated price ranges, and
-                            estimate notes</td>
-                        <td>Lets visitors compare options and understand that the prices are not final quotes.</td>
+                        <td><code>index.html</code>: a table comparing print ideas, example uses, materials, and
+                            estimated price ranges</td>
+                        <td>Lets visitors compare useful examples and understand that the prices are starting estimates.</td>
                         <td>New; the earlier projects do not have useful print-shop prices to reuse.</td>
                     </tr>
                     <tr>
@@ -108,9 +108,9 @@
                     </tr>
                     <tr>
                         <td>Order review and payment placeholder</td>
-                        <td><code>checkout.html</code>: fixed example order summary and a payment-choice form; configuration choices appear in the page address</td>
-                        <td>Shows a possible final step while keeping the payment form safe and clear.</td>
-                        <td>New. The draft does not process a payment; connecting the summary to each choice is left for later improvement.</td>
+                        <td><code>checkout.html</code>: a labeled fixed example summary and payment-choice demonstration; configuration choices appear in the page address</td>
+                        <td>Demonstrates a review step without suggesting that an order or payment is actually submitted.</td>
+                        <td>New. This site does not process payments or save orders; the page identifies those limits.</td>
                     </tr>
                     <tr>
                         <td>Original SVG</td>
@@ -165,12 +165,12 @@
                     </tr>
                 </tbody>
             </table>
-            <p>This map describes the current draft. Will update it if testing or later improvements change the site.</p>
+            <p>This map describes the current three-page site. Update it if final testing leads to further changes.</p>
         </section>
         <section>
             <h2>3. Focused Release Check</h2>
             <ul>
-                <li>HTML and CSS: Browser check found one main landmark and one main heading on each page; CSS loaded in the browser. Formal HTML and CSS validation is still needed.</li>
+                <li>HTML and CSS: Browser checks found one main landmark and one main heading on each page; the shared stylesheet loaded. Formal HTML and CSS validation has not been completed.</li>
                 <li>Links and assets: The three pages and local illustration opened. Page links and in-page targets were checked. Published links still need to be tested after publishing.</li>
                 <li>320 CSS pixels: All three pages were checked at 320px with no horizontal page overflow. At 640px (a narrow-width check), all three pages also reflowed without overflow. Actual 200% browser zoom still needs testing.</li>
                 <li>Keyboard and visible focus: Tab showed a visible outline on the skip link and brand link. The mobile menu opened, closed with Escape, and returned focus to its button. A full keyboard pass is still needed.</li>
@@ -194,24 +194,24 @@
                     <tr>
                         <td>Changing the part, material, size, or quantity does not change the order summary.</td>
                         <td>A visitor could mistake the fixed cable clip details for the choices they entered.</td>
-                        <td>Added the heading “Fixed example order summary” and a warning that the list is not the visitor's order and does not show their selections. This reduces confusion but does not make the summary dynamic.</td>
+                        <td>Added the heading “Fixed example order summary” and a warning that the list is not the visitor's order and does not show their selections. The page now clearly identifies the example as fixed; it does not make the summary dynamic.</td>
                         <td>Configured a desk hook, PETG, blue, 90mm length, and quantity 3. Those choices appeared in the page address; the summary still showed Cable clip, PLA/black, 65 × 25 × 16 mm, and quantity 1. The warning clearly explained the mismatch.</td>
                     </tr>
                     <tr>
                         <td>The payment choice is not sent or saved as an order.</td>
                         <td>Visitors may expect the submit button to place a real order.</td>
-                        <td>Not connected yet. The page says the payment is not active and does not request card details.</td>
-                        <td>Selected Invoice and submitted. The choice appeared in the page address, but no order was sent or saved. Retest if a secure order service is added.</td>
+                        <td>Clarified that payment is not connected, no card details are accepted, and no order is sent. Renamed the button “Continue to the demo note” so it does not claim to submit an order.</td>
+                        <td>Selected Invoice and continued. The page returned to the demo note, but no order was sent or saved. A live store would need a separate system to process orders.</td>
                     </tr>
                     <tr>
                         <td>The estimate does not change when print options change.</td>
                         <td>The shown price may not reflect a larger part, stronger infill, or higher quantity.</td>
-                        <td>Not calculated yet. The page identifies the price as a starting estimate.</td>
-                        <td>Changed print options and confirmed the estimate stayed at $8-$14. Recheck after a pricing method is added.</td>
+                        <td>Clarified on the home and configuration pages that listed prices are starting estimates, not quotes, and the configurator does not recalculate them.</td>
+                        <td>Changed the part and print settings; the estimate remained $8-$14. The disclosure matches the behavior.</td>
                     </tr>
                 </tbody>
             </table>
-            <p>The summary warning is the repair completed for this checkpoint. The dynamic summary, real order handling, and price calculation remain open improvements.</p>
+            <p>The summary warning is the main repair: it prevents the fixed example from being mistaken for the visitor's selections. Payment and price calculations remain outside this site.</p>
         </section>
         <section>
             <h2>5. Screenshots</h2>
@@ -233,10 +233,15 @@
         </section>
         <section>
             <h2>6. Sources, Assets, and AI</h2>
-            <p><strong>MDN/official sources:</strong> [Concise list with links]</p>
-            <p><strong>Assets and licenses:</strong> [Asset, creator, source, license/permission, and modification]</p>
-            <p><strong>AI disclosure:</strong> [State “No generative AI was used,” or document the tool, purpose,
-                meaningful assistance, verification, and final decision.]</p>
+            <p><strong>MDN/official sources:</strong>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form">MDN: Form element</a>;
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table">MDN: Table element</a>;
+                <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-current">MDN: aria-current</a>;
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion">MDN: prefers-reduced-motion</a>.
+            </p>
+            <p><strong>Assets and licenses:</strong> <code>assets/part-diagram.svg</code> is an original diagram
+                created for this project. The project pages use no other images.</p>
+            <p><strong>AI disclosure:</strong> No generative AI was used.</p>
         </section>
     </main>
 </body>

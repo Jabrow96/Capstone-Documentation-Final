@@ -23,7 +23,6 @@ h2 {
 
 section {
     margin-block: 2rem;
-    break-inside: avoid;
 }
 
 table {
@@ -33,6 +32,7 @@ table {
 
 section figure {
     margin: 1.5rem 0;
+    break-inside: avoid;
 }
 
 section figure img {
@@ -54,6 +54,10 @@ th {
     background: #f1f1f1;
 }
 
+tr {
+    break-inside: avoid;
+}
+
 dt {
     font-weight: 700;
 }
@@ -66,6 +70,10 @@ dd {
     body {
         max-width: none;
         padding: 0;
+    }
+
+    h2 {
+        break-after: avoid;
     }
 
     a {
