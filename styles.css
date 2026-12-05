@@ -353,6 +353,10 @@ h2 {
   margin-block: .35rem;
 }
 
+.footer-inner a {
+  color: #fff;
+}
+
 .page-content {
   padding-block: clamp(1.5rem, 4vw, 3rem);
 }
