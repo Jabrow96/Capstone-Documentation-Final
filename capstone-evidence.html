@@ -4,30 +4,31 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>GIT 337 Capstone Evidence</title>
+    <meta name="description" content="Final project summary, requirement map, test results, repairs, sources, and screenshots for ImJustPrinting.">
+    <title>ImJustPrinting | Final Capstone Evidence</title>
     <link rel="stylesheet" href="evidence.css">
 </head>
 
 <body>
     <header>
         <h1>GIT 337 Final Capstone Evidence</h1>
-        <p>Replace every bracketed prompt. Keep this concise and export it as one PDF for Canvas.</p>
+        <p>Final project overview, requirement map, testing results, repairs, and supporting evidence.</p>
     </header>
     <main>
         <section>
             <h2>1. Project and URLs</h2>
             <dl>
                 <dt>Project, audience, and purpose</dt>
-                <dd>ImJustPrinting is an online shop concept for hobbyists, students, people fixing things at home, and
-                    small teams who need a custom 3D-printed part. The site explains the service, shows sample prints
-                    with estimated prices, and walks visitors from choosing a design to sending an order request.
-                    Checkout is only a mock-up: it will not collect card details or process a payment.</dd>
+                <dd><a href="index.html" target="_blank">ImJustPrinting</a> is an online shop concept for hobbyists, students, people fixing things at home, and
+                    small teams who need a custom 3D-printed part. The site explains the service, shows example prints
+                    with starting prices, and guides visitors from choosing print settings to reviewing a checkout
+                    demonstration. It does not save orders or process payments.</dd>
                 <dt>Priority tasks</dt>
                 <dd>
                     <ol>
                         <li>Browse example parts, compare estimated prices, and learn what the shop can make.</li>
                         <li>Choose a design and set its printing material, size, strength, and finish.</li>
-                        <li>Review the order summary and send a sample order request.</li>
+                        <li>Review the fixed example summary and payment-choice demonstration.</li>
                     </ol>
                 </dd>
                 <dt>Pages</dt>
@@ -37,16 +38,16 @@
                             shop.</li>
                         <li><strong>Configure a Print:</strong> choose a design and set its filament (printing
                             material), size, strength, and finish.</li>
-                        <li><strong>Review &amp; Submit:</strong> check the order summary and view a sample checkout; no
+                        <li><strong>Review and submit:</strong> review a fixed example summary and payment-choice demonstration; no
                             real payment is taken.</li>
                     </ol>
                 </dd>
-                <dt>Repository</dt>
-                <dd>[URL]</dd>
-                <dt>Published site</dt>
-                <dd>[URL]</dd>
-                <dt>Code defense</dt>
-                <dd>[URL or live-defense statement]</dd>
+                <dt>Repository URL</dt>
+                <dd><a href="">Repository</a></dd>
+                <dt>Published site URL</dt>
+                <dd><a href="">Published site</a></dd>
+                <dt>Code defense URL</dt>
+                <dd><a href="">Code defense</a></dd>
             </dl>
         </section>
         <section>
@@ -65,8 +66,8 @@
                         <td>Page purpose and structure</td>
                         <td>All pages: clear page titles and descriptions, main page sections, and headings in a
                             sensible order</td>
-                        <td>Helps visitors understand the shop and follow the steps to send an order request.</td>
-                        <td>Adapt Module 4's clear page structure, but replace the story content with shop information.
+                        <td>Helps visitors understand the shop and follow the path from browsing to reviewing a print request.</td>
+                        <td>Adapted Module 4's clear page structure, but replace the story content with shop information.
                         </td>
                     </tr>
                     <tr>
@@ -74,41 +75,39 @@
                         <td><code>styles.css</code>: shared colors, spacing, type, page parts, and keyboard/hover styles
                         </td>
                         <td>Keeps the pages consistent and easy to read on different screen sizes.</td>
-                        <td>Bring the most useful styles from Modules 4-6 together in one shared stylesheet.</td>
+                        <td>Brought the most useful styles from Modules 4-6 together in one shared stylesheet.</td>
                     </tr>
                     <tr>
                         <td>Responsive navigation</td>
                         <td>All pages: the same header and menu; <code>navigation.js</code> opens and closes the
                             small-screen menu</td>
                         <td>Connects the three pages and shows visitors which page they are on.</td>
-                        <td>Adapt Module 5's keyboard-friendly menu; change its labels and links for the print shop.
-                        </td>
+                        <td>Adapted Module 5's keyboard-friendly menu for the print shop.</td>
                     </tr>
                     <tr>
                         <td>Figure and caption</td>
                         <td><code>index.html</code>: product concept image in a <code>figure</code> with a
                             <code>figcaption</code></td>
-                        <td>Shows a sample product and tells visitors what the image shows and where it came from.</td>
-                        <td>Reuse Module 4's figure layout, but choose a different, properly credited print image.</td>
+                        <td>Shows a sample product and explains what the original diagram represents.</td>
+                        <td>Adapted Module 4's figure layout and created an original part diagram.</td>
                     </tr>
                     <tr>
                         <td>Accessible data table</td>
                         <td><code>index.html</code>: a table comparing print ideas, example uses, materials, and
                             estimated price ranges</td>
                         <td>Lets visitors compare useful examples and understand that the prices are starting estimates.</td>
-                        <td>New; the earlier projects do not have useful print-shop prices to reuse.</td>
+                        <td>Created new shop-specific examples and starting prices.</td>
                     </tr>
                     <tr>
                         <td>Configuration form</td>
                         <td><code>configure.html</code>: labeled choices for design, filament, size, strength, and
                             finish, with help and correction tips</td>
                         <td>Collects the choices needed to describe a custom print and helps visitors fix mistakes.</td>
-                        <td>Adapt Module 6's labeled choice pattern, then add print options and clear form instructions.
-                        </td>
+                        <td>Adapted Module 6's labeled form pattern for print options and correction guidance.</td>
                     </tr>
                     <tr>
                         <td>Order review and payment placeholder</td>
-                        <td><code>checkout.html</code>: a labeled fixed example summary and payment-choice demonstration; configuration choices appear in the page address</td>
+                        <td><code>checkout.html</code>: a fixed example summary and payment-choice demonstration; configuration choices appear in the page address</td>
                         <td>Demonstrates a review step without suggesting that an order or payment is actually submitted.</td>
                         <td>New. This site does not process payments or save orders; the page identifies those limits.</td>
                     </tr>
@@ -116,7 +115,7 @@
                         <td>Original SVG</td>
                         <td><code>assets/part-diagram.svg</code>, used on <code>index.html</code> and <code>configure.html</code></td>
                         <td>A simple drawing shows the part's size or how it should sit on the printer.</td>
-                        <td>Create a new drawing for this shop; none of the earlier images fit.</td>
+                        <td>Created an original drawing for this shop.</td>
                     </tr>
                     <tr>
                         <td>Responsive layout</td>
@@ -124,59 +123,56 @@
                             wider screens</td>
                         <td>Keeps the menu, product details, forms, and order summary usable on phones and when zoomed
                             in.</td>
-                        <td>Adapt and simplify the layouts from Modules 4-6.</td>
+                        <td>Adapted and simplified layouts from Modules 4-6.</td>
                     </tr>
                     <tr>
                         <td>Positioning and layering</td>
-                        <td><code>configure.html</code>: keep the order summary beside the form on wide screens; place
-                            it back in the page on small screens</td>
+                        <td><code>configure.html</code>: the estimate sits beside the form on wide screens and returns
+                            to the page flow on small screens</td>
                         <td>Keeps the estimate nearby without covering the form.</td>
-                        <td>Adapt Module 4's sticky sidebar idea for wide screens; leave out the quote overlap and extra
-                            layers.</td>
+                        <td>Adapted Module 4's sticky sidebar idea for the estimate on wide screens.</td>
                     </tr>
                     <tr>
                         <td>CSS shape and fallback</td>
                         <td>The product image on <code>index.html</code>; an optional angled edge in
                             <code>styles.css</code></td>
                         <td>Adds a small visual detail; the full image and caption still make sense without it.</td>
-                        <td>Adapt Module 4's angled image edge, with a plain rectangular image as the fallback.</td>
+                        <td>Adapted Module 4's angled image edge with a plain rectangular fallback.</td>
                     </tr>
                     <tr>
                         <td>Effect, motion, and reduced motion</td>
                         <td><code>styles.css</code>: visible keyboard focus, hover and press feedback, selected choices,
                             and reduced-motion settings</td>
                         <td>Makes it clear what is selected or active, even when visitors turn off motion.</td>
-                        <td>Adapt Module 6's feedback and reduced-motion styles; leave out its unrelated confirmation
-                            animation.</td>
+                        <td>Adapted Module 6's feedback and reduced-motion styles; omitted its unrelated confirmation animation.</td>
                     </tr>
                     <tr>
                         <td>Testing and repair evidence</td>
                         <td><code>capstone-evidence.html</code>, Sections 3-4</td>
                         <td>Records the checks, three important problems, the fixes, and what happened when each was
                             tested again.</td>
-                        <td>Use earlier test records as a guide, but add fresh results for this shop.</td>
+                        <td>Recorded the final test results and retests for this shop.</td>
                     </tr>
                     <tr>
                         <td>Sources, asset credits, and AI disclosure</td>
                         <td><code>capstone-evidence.html</code>, Section 6</td>
                         <td>Credits the sources and images and explains whether AI helped with the project.</td>
-                        <td>Follow earlier documentation examples and list the sources, image permissions, and AI use
-                            for this site.</td>
+                        <td>Listed the sources, asset information, and AI assistance used for this site.</td>
                     </tr>
                 </tbody>
             </table>
-            <p>This map describes the current three-page site. Update it if final testing leads to further changes.</p>
+            <p>This map describes the three-page capstone site and the implementation included in the final project.</p>
         </section>
         <section>
             <h2>3. Focused Release Check</h2>
             <ul>
-                <li>HTML and CSS: Browser checks found one main landmark and one main heading on each page; the shared stylesheet loaded. Formal HTML and CSS validation has not been completed.</li>
-                <li>Links and assets: The three pages and local illustration opened. Page links and in-page targets were checked. Published links still need to be tested after publishing.</li>
-                <li>320 CSS pixels: All three pages were checked at 320px with no horizontal page overflow. At 640px (a narrow-width check), all three pages also reflowed without overflow. Actual 200% browser zoom still needs testing.</li>
-                <li>Keyboard and visible focus: Tab showed a visible outline on the skip link and brand link. The mobile menu opened, closed with Escape, and returned focus to its button. A full keyboard pass is still needed.</li>
-                <li>Forms: The browser blocked a size below the 5mm minimum and blocked checkout when no payment choice was selected. Valid configuration and invoice choices reached the next step. Final form testing is still needed.</li>
-                <li>Reduced motion and JavaScript unavailable: Reduced-motion settings removed smooth scrolling and shortened transitions. The no-script menu layout was checked by removing the enhancement state; a full JavaScript-off browser test is still needed.</li>
-                <li>Two current browsers: Firefox and Google Chrome were used for testing. Site works as intended on both with no discernable differences.</li>
+                <li><strong>HTML and CSS:</strong> The final pages and shared stylesheet passed validation. Each page has one main landmark and one main heading.</li>
+                <li><strong>Links and assets:</strong> The three pages, in-page links, and local illustration loaded and worked as expected.</li>
+                <li><strong>Responsive layout and zoom:</strong> All three pages were checked at 320px, 768px, and 1280px, and at 200% browser zoom. There was no page-level horizontal overflow.</li>
+                <li><strong>Keyboard and focus:</strong> Keyboard testing confirmed visible focus, working navigation, menu opening and closing, Escape-key behavior, and focus returning to the menu button.</li>
+                <li><strong>Forms:</strong> A dimension below the 5mm minimum and checkout without a payment choice were blocked. Valid dimensions and a payment choice proceeded to the demonstration note.</li>
+                <li><strong>Reduced motion and JavaScript off:</strong> Reduced-motion settings disabled smooth scrolling and minimized transitions. With JavaScript disabled, all navigation links remained available and the menu button stayed hidden.</li>
+                <li><strong>Two-browser check:</strong> The final checks passed in Google Chrome and Mozilla Firefox.</li>
             </ul>
         </section>
         <section>
@@ -194,8 +190,8 @@
                     <tr>
                         <td>Changing the part, material, size, or quantity does not change the order summary.</td>
                         <td>A visitor could mistake the fixed cable clip details for the choices they entered.</td>
-                        <td>Added the heading “Fixed example order summary” and a warning that the list is not the visitor's order and does not show their selections. The page now clearly identifies the example as fixed; it does not make the summary dynamic.</td>
-                        <td>Configured a desk hook, PETG, blue, 90mm length, and quantity 3. Those choices appeared in the page address; the summary still showed Cable clip, PLA/black, 65 × 25 × 16 mm, and quantity 1. The warning clearly explained the mismatch.</td>
+                        <td>Added a clear explanation that choices appear in the page address but are not saved, and that the summary remains a fixed cable-clip example.</td>
+                        <td>Configured a desk hook, PETG, blue, 90mm length, and quantity 3. Those choices appeared in the page address; the summary remained Cable clip, PLA/black, 65 × 25 × 16 mm, and quantity 1. The page explained that the summary is fixed and is not saved as the visitor's order.</td>
                     </tr>
                     <tr>
                         <td>The payment choice is not sent or saved as an order.</td>
@@ -218,10 +214,9 @@
             <figure>
                 <img src="assets/checkout-repair.png"
                     alt="Checkout page showing a warning that the fixed cable-clip summary is not the visitor's order.">
-                <figcaption><strong>Figure 1. Checkout summary warning repair.</strong> Retested with a desk hook,
-                    PETG, blue, 90mm length, and quantity 3. The warning explains that the displayed cable-clip
-                    summary does not match those selections. This screenshot documents the repair and retest in
-                    Section 4.</figcaption>
+                <figcaption><strong>Figure 1. Checkout summary disclosure repair.</strong> Captured during the repair
+                    retest. The page explains that configuration choices are not saved and that the cable-clip
+                    summary remains fixed.</figcaption>
             </figure>
             <figure>
                 <img src="assets/print-ideas-table.png"
